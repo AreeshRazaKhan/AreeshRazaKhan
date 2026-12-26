@@ -1,60 +1,41 @@
+# Hi, I'm Areesh 👋 AI Engineer
 
-# Hi, I'm a Frontend Developer 👋
+I build AI agents and RAG workflows in Python, and the web apps around them. I work at **Nanolix Digital** in Islamabad, Pakistan.
 
-I'm a frontend developer based in Pakistan who enjoys building modern, responsive, and interactive web experiences. I work mainly with **React, Next.js, WordPress, and Shopify**, and I’m expanding my skills in **Python, Flask, and AI engineering**.
+## What I Work With
 
-## About Me
+### AI and Agents
 
-- 💻 Frontend Developer at **Nanolix Digital**
-- 🌐 Building web applications with **Next.js, headless WordPress, and Shopify**
-- 🎨 Interested in clean UI, responsive layouts, and smooth animations
-- 🐍 Learning **Python and Flask**
-- 🤖 Currently learning **AI Engineering**
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat&logo=crewai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-444444?style=flat)
+![Langfuse](https://img.shields.io/badge/Langfuse-444444?style=flat)
 
-## Skills & Technologies
-
-### Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-### CMS & E-commerce
-
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat&logo=webflow&logoColor=white)
-![Squarespace](https://img.shields.io/badge/Squarespace-000000?style=flat&logo=squarespace&logoColor=white)
-
-### Programming & Currently Learning
+### Backend and Data
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![AI Engineering](https://img.shields.io/badge/AI_Engineering-Currently_Learning-8A2BE2?style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
 
-### Tools & Libraries
+### Web
 
-- Git and GitHub
-- WordPress REST API
-- Shopify Storefront API
-- GraphQL
-- Framer Motion, GSAP, and Swiper
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
 
-## Current Focus
+### Tools
 
-- Improving my skills in **React and Next.js**
-- Building better headless WordPress and Shopify experiences
-- Learning **Python and Flask**
-- Exploring **AI engineering** and its practical applications
+Docker, AWS, Vercel, Git, GitHub, Claude Code
 
 ## Connect With Me
 
+- **LinkedIn:** [areesh-khan-5877a7231](https://www.linkedin.com/in/areesh-khan-5877a7231)
 - **GitHub:** [@AreeshRazaKhan](https://github.com/AreeshRazaKhan)
-
----
-
-*Always learning, building, and improving.*
